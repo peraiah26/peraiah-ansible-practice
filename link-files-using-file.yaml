@@ -4,6 +4,6 @@
   tasks:
   - name: file
     ansible.builtin.file:
-      src: /root/peraiah
+      src: /root/file1
       dest: /root/tellagorla.txt
       state: link
