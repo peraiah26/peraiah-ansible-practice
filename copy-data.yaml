@@ -1,0 +1,8 @@
+- name: using the copy module
+  hosts: server
+  become: yes
+  tasks:
+  - name: copy the files
+    ansible.builtin.copy:
+      src: /root/ipl
+      dest: /root/file1
