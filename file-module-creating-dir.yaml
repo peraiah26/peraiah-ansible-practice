@@ -1,0 +1,8 @@
+- name: creating file using file module
+  hosts: server
+  become: yes
+  tasks:
+  - name: file
+    ansible.builtin.file:
+      path: /root/mydir
+      state: directory
