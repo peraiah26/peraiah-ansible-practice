@@ -4,7 +4,7 @@
   tasks:
   - name: copy
     ansible.builtin.copy:
-      src: /root/ansibl_dir
+      src: /root/ansible_dir
       dest: /root
       owner: peraiah
       group: peraiah
