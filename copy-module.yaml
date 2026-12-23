@@ -5,7 +5,7 @@
   - name: copy
     ansible.builtin.copy:
       src: /root/ansible_dir
-      dest: /root
+      dest: /root/
       owner: peraiah
       group: peraiah
       mode: '0744'
